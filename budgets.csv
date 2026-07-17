@@ -1,0 +1,41 @@
+period_start,department,service_line,budget_amount,actual_amount,variance_amount,approval_status
+2026-04-01,Cardiology,Cardiac Sciences,8200000,7078662.42,-1121337.58,Pending Revision
+2026-04-01,Nephrology,Renal Sciences,7600000,8236628.25,636628.25,CFO Review
+2026-04-01,Urology,Surgical Sciences,31900000,32702901.0,802901.0,CFO Review
+2026-04-01,Emergency,Emergency Medicine,22500000,25002018.38,2502018.38,Approved
+2026-04-01,Orthopedics,Surgical Sciences,30700000,28919670.29,-1780329.71,CFO Review
+2026-04-01,Neurology,Neurosciences,31300000,28658159.6,-2641840.4,Approved
+2026-04-01,ICU,Critical Care,8400000,7973369.28,-426630.72,Pending Revision
+2026-04-01,Laboratory,Diagnostics,8900000,9810187.83,910187.83,Approved
+2026-04-01,Radiology,Diagnostics,20500000,20385332.62,-114667.38,CFO Review
+2026-04-01,Pharmacy,Retail and Inpatient,21700000,19191603.06,-2508396.94,CFO Review
+2026-05-01,Cardiology,Cardiac Sciences,10700000,10705368.17,5368.17,Pending Revision
+2026-05-01,Nephrology,Renal Sciences,15200000,14164792.73,-1035207.27,Pending Revision
+2026-05-01,Urology,Surgical Sciences,24000000,22819686.71,-1180313.29,Approved
+2026-05-01,Emergency,Emergency Medicine,17400000,18617298.1,1217298.1,Pending Revision
+2026-05-01,Orthopedics,Surgical Sciences,13500000,14218310.25,718310.25,Pending Revision
+2026-05-01,Neurology,Neurosciences,10000000,10476100.98,476100.98,Pending Revision
+2026-05-01,ICU,Critical Care,10800000,12378501.97,1578501.97,Approved
+2026-05-01,Laboratory,Diagnostics,16000000,18719022.99,2719022.99,Pending Revision
+2026-05-01,Radiology,Diagnostics,29600000,30784992.86,1184992.86,CFO Review
+2026-05-01,Pharmacy,Retail and Inpatient,17600000,20489178.15,2889178.15,CFO Review
+2026-06-01,Cardiology,Cardiac Sciences,10600000,9750050.32,-849949.68,CFO Review
+2026-06-01,Nephrology,Renal Sciences,23000000,23846352.77,846352.77,Pending Revision
+2026-06-01,Urology,Surgical Sciences,29200000,31229094.3,2029094.3,CFO Review
+2026-06-01,Emergency,Emergency Medicine,25500000,23802614.76,-1697385.24,Approved
+2026-06-01,Orthopedics,Surgical Sciences,20600000,18041326.27,-2558673.73,CFO Review
+2026-06-01,Neurology,Neurosciences,28800000,32721113.74,3921113.74,Approved
+2026-06-01,ICU,Critical Care,30400000,29874605.51,-525394.49,CFO Review
+2026-06-01,Laboratory,Diagnostics,23100000,23876079.53,776079.53,Approved
+2026-06-01,Radiology,Diagnostics,30900000,33073645.53,2173645.53,Approved
+2026-06-01,Pharmacy,Retail and Inpatient,20600000,23489182.49,2889182.49,CFO Review
+2026-07-01,Cardiology,Cardiac Sciences,23000000,26480271.78,3480271.78,Pending Revision
+2026-07-01,Nephrology,Renal Sciences,16000000,14799382.18,-1200617.82,Approved
+2026-07-01,Urology,Surgical Sciences,13500000,13228884.07,-271115.93,CFO Review
+2026-07-01,Emergency,Emergency Medicine,29700000,31362941.62,1662941.62,CFO Review
+2026-07-01,Orthopedics,Surgical Sciences,23500000,21990664.2,-1509335.8,Pending Revision
+2026-07-01,Neurology,Neurosciences,13500000,14132011.33,632011.33,Approved
+2026-07-01,ICU,Critical Care,15100000,16106474.01,1006474.01,Approved
+2026-07-01,Laboratory,Diagnostics,28800000,26880402.75,-1919597.25,Pending Revision
+2026-07-01,Radiology,Diagnostics,20400000,21952337.92,1552337.92,CFO Review
+2026-07-01,Pharmacy,Retail and Inpatient,9900000,11670591.72,1770591.72,Pending Revision

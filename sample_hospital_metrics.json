@@ -1,0 +1,23 @@
+{
+  "hospital": "Demo Multispecialty Hospital",
+  "period": "FY 2026 MTD",
+  "beds": 650,
+  "departments": [
+    { "name": "Cardiology", "revenue_cr": 28.4, "op_visits": 8420, "ip_admissions": 920, "alos": 3.8, "occupancy": 91 },
+    { "name": "Nephrology", "revenue_cr": 14.6, "op_visits": 4220, "ip_admissions": 410, "alos": 4.4, "occupancy": 82 },
+    { "name": "Urology", "revenue_cr": 12.8, "op_visits": 3980, "ip_admissions": 360, "alos": 3.1, "occupancy": 76 },
+    { "name": "Emergency", "revenue_cr": 10.2, "op_visits": 11240, "ip_admissions": 680, "alos": 1.6, "occupancy": 88 },
+    { "name": "Orthopedics", "revenue_cr": 18.9, "op_visits": 5360, "ip_admissions": 540, "alos": 4.9, "occupancy": 84 }
+  ],
+  "payers": [
+    { "type": "Cash", "share": 42 },
+    { "type": "Insurance", "share": 31 },
+    { "type": "Corporate", "share": 18 },
+    { "type": "Package", "share": 9 }
+  ],
+  "alerts": [
+    { "severity": "high", "code": "AR_AGING", "message": "Insurance outstanding above 45 days is rising" },
+    { "severity": "medium", "code": "BED_PRESSURE", "message": "ICU occupancy forecast above 94%" },
+    { "severity": "medium", "code": "LOW_STOCK", "message": "Critical antibiotic stock below reorder level" }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-07-17T12:58:39Z",
+  "seed": 6502026,
+  "row_counts": {
+    "patients": 240,
+    "visits": 720,
+    "billing": 720,
+    "budgets": 40,
+    "quality_events": 90,
+    "inventory": 10,
+    "ar_aging": 5
+  },
+  "date_range": {
+    "from": "2026-04-01",
+    "to": "2026-07-17"
+  },
+  "tables": {
+    "patients.csv": "Masked patient demographics for filter and cohort testing.",
+    "visits.csv": "Visit-level OP, IP, Emergency, and Daycare activity.",
+    "billing.csv": "Billing facts for revenue, profitability, payer mix, and doctor performance.",
+    "budgets.csv": "Monthly department budget vs actual records.",
+    "quality_events.csv": "NABH, infection control, complaint, and incident testing events.",
+    "inventory.csv": "Stock, expiry, ABC, VED, and vendor testing records.",
+    "ar_aging.csv": "Insurance and corporate outstanding balances for AR testing."
+  }
+}

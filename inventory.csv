@@ -1,0 +1,11 @@
+item_code,item_name,category,stock_qty,reorder_level,stock_value,expiry_date,abc_class,ved_class,vendor
+INV0001,Meropenem,Consumable,750,197,1349421.73,2026-10-21,B,Essential,Apollo Supply
+INV0002,Heparin,Biomedical,364,66,362754.81,2026-09-22,B,Vital,CarePlus
+INV0003,Normal Saline,Lab,234,185,176720.51,2027-01-27,B,Vital,Medline
+INV0004,Contrast Dye,Biomedical,766,201,1758775.85,2027-04-08,B,Essential,CarePlus
+INV0005,Dialyzer,Consumable,956,74,1290053.12,2027-06-26,A,Desirable,Apollo Supply
+INV0006,Stent,Lab,383,169,1028993.22,2027-08-20,A,Vital,BioTrack
+INV0007,Implant Kit,Pharmacy,599,56,2401698.93,2026-10-04,A,Vital,BioTrack
+INV0008,CBC Reagent,Lab,941,90,3464124.81,2027-08-28,C,Vital,Medline
+INV0009,Surgical Gloves,Consumable,59,203,308644.8,2027-03-24,C,Essential,BioTrack
+INV0010,Ventilator Circuit,Biomedical,737,76,2874766.35,2027-05-28,C,Essential,Medline

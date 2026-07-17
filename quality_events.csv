@@ -1,0 +1,91 @@
+event_id,event_at,department,event_type,severity,capa_status
+Q00001,2026-07-05,Orthopedics,Fall,Low,Open
+Q00002,2026-05-15,Orthopedics,HAI,Medium,In Progress
+Q00003,2026-07-07,Cardiology,Complaint,Medium,Closed
+Q00004,2026-07-10,Radiology,Medication Error,Low,Open
+Q00005,2026-07-16,Laboratory,TAT Breach,Low,Open
+Q00006,2026-07-14,Orthopedics,Medication Error,Low,Closed
+Q00007,2026-05-19,Laboratory,Fall,Low,In Progress
+Q00008,2026-04-26,Orthopedics,Pressure Injury,Low,Open
+Q00009,2026-07-13,ICU,Complaint,Medium,Open
+Q00010,2026-04-01,Laboratory,Complaint,Medium,Open
+Q00011,2026-06-19,Orthopedics,Pressure Injury,Low,Closed
+Q00012,2026-07-12,Neurology,Complaint,High,Closed
+Q00013,2026-06-11,Urology,Fall,Medium,Closed
+Q00014,2026-06-01,Urology,Complaint,Medium,Open
+Q00015,2026-04-14,Orthopedics,HAI,Low,Closed
+Q00016,2026-05-25,Pharmacy,Pressure Injury,Low,Open
+Q00017,2026-06-11,Urology,HAI,High,Closed
+Q00018,2026-07-03,Nephrology,TAT Breach,Low,Closed
+Q00019,2026-07-05,Neurology,Medication Error,Low,Closed
+Q00020,2026-04-14,Cardiology,Fall,Low,Open
+Q00021,2026-07-17,Radiology,Fall,Low,Open
+Q00022,2026-05-17,Radiology,Pressure Injury,High,Closed
+Q00023,2026-04-07,Emergency,Medication Error,Low,In Progress
+Q00024,2026-07-06,Emergency,Pressure Injury,Low,Open
+Q00025,2026-06-08,Radiology,Medication Error,Low,In Progress
+Q00026,2026-05-06,Orthopedics,Pressure Injury,Medium,In Progress
+Q00027,2026-05-15,Laboratory,TAT Breach,Medium,In Progress
+Q00028,2026-04-09,Radiology,HAI,Medium,In Progress
+Q00029,2026-04-18,Emergency,TAT Breach,Low,Open
+Q00030,2026-04-23,Emergency,Pressure Injury,Medium,Open
+Q00031,2026-06-07,Nephrology,Pressure Injury,Low,Open
+Q00032,2026-05-01,ICU,Fall,Low,Closed
+Q00033,2026-04-08,Cardiology,Fall,Low,Open
+Q00034,2026-06-05,Neurology,TAT Breach,Low,In Progress
+Q00035,2026-06-05,Cardiology,Fall,Low,Closed
+Q00036,2026-04-10,Nephrology,Pressure Injury,Low,Open
+Q00037,2026-06-19,Radiology,TAT Breach,High,Closed
+Q00038,2026-06-02,ICU,Fall,Medium,In Progress
+Q00039,2026-05-29,Pharmacy,Complaint,Medium,In Progress
+Q00040,2026-06-18,Neurology,TAT Breach,Low,Open
+Q00041,2026-07-11,Pharmacy,Fall,Low,Closed
+Q00042,2026-06-08,Pharmacy,Pressure Injury,Medium,Open
+Q00043,2026-05-01,Nephrology,Complaint,Low,Closed
+Q00044,2026-06-26,Orthopedics,Fall,Low,In Progress
+Q00045,2026-04-23,Cardiology,Pressure Injury,Low,Closed
+Q00046,2026-06-12,Emergency,Complaint,Low,In Progress
+Q00047,2026-07-03,Orthopedics,Medication Error,Medium,In Progress
+Q00048,2026-04-27,Cardiology,Pressure Injury,Low,Closed
+Q00049,2026-04-25,Orthopedics,Pressure Injury,Low,Open
+Q00050,2026-07-10,Urology,Fall,High,Open
+Q00051,2026-04-06,Urology,HAI,Low,Open
+Q00052,2026-05-07,Radiology,Pressure Injury,Low,Open
+Q00053,2026-05-14,Pharmacy,TAT Breach,Low,Open
+Q00054,2026-05-18,ICU,Complaint,Medium,Closed
+Q00055,2026-06-20,Cardiology,HAI,Medium,In Progress
+Q00056,2026-07-13,Cardiology,Fall,Low,Closed
+Q00057,2026-04-06,Radiology,HAI,Low,In Progress
+Q00058,2026-04-25,Emergency,Pressure Injury,Low,Closed
+Q00059,2026-04-11,Cardiology,HAI,High,In Progress
+Q00060,2026-05-17,Pharmacy,Pressure Injury,Low,Closed
+Q00061,2026-04-15,Neurology,Fall,Medium,In Progress
+Q00062,2026-07-10,Urology,Complaint,Medium,Open
+Q00063,2026-06-05,Radiology,Complaint,Medium,Open
+Q00064,2026-06-28,ICU,Medication Error,Medium,In Progress
+Q00065,2026-04-30,Nephrology,Medication Error,Medium,In Progress
+Q00066,2026-06-13,Laboratory,TAT Breach,Low,Open
+Q00067,2026-04-08,Orthopedics,Medication Error,Medium,Open
+Q00068,2026-07-01,ICU,TAT Breach,Medium,In Progress
+Q00069,2026-04-09,ICU,TAT Breach,Low,Closed
+Q00070,2026-05-21,Emergency,Fall,Medium,In Progress
+Q00071,2026-06-27,Cardiology,HAI,Low,Closed
+Q00072,2026-04-03,Pharmacy,Complaint,Medium,In Progress
+Q00073,2026-05-27,Neurology,TAT Breach,Medium,In Progress
+Q00074,2026-06-20,Radiology,Medication Error,Medium,In Progress
+Q00075,2026-07-11,Cardiology,Pressure Injury,Medium,Closed
+Q00076,2026-06-25,Emergency,TAT Breach,Low,Closed
+Q00077,2026-06-07,Pharmacy,Medication Error,Medium,Open
+Q00078,2026-05-01,Nephrology,Fall,Low,Open
+Q00079,2026-07-08,Emergency,Medication Error,Low,In Progress
+Q00080,2026-04-19,Emergency,Pressure Injury,Low,Open
+Q00081,2026-07-04,Cardiology,Fall,Low,Closed
+Q00082,2026-07-09,Nephrology,HAI,Medium,Closed
+Q00083,2026-04-30,ICU,Fall,Low,Closed
+Q00084,2026-05-30,Neurology,HAI,Low,Closed
+Q00085,2026-06-11,Nephrology,TAT Breach,Low,Closed
+Q00086,2026-06-13,Cardiology,TAT Breach,Low,In Progress
+Q00087,2026-05-03,Neurology,Medication Error,Medium,In Progress
+Q00088,2026-04-27,Nephrology,Pressure Injury,High,In Progress
+Q00089,2026-05-29,Urology,Pressure Injury,Low,Open
+Q00090,2026-07-07,Neurology,Medication Error,Low,Open
